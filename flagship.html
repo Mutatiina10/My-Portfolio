@@ -1,0 +1,227 @@
+<!-- flagship-project.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MUTATIINA NDYAGUMANAWE EDIGAR - Flagship Project</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      line-height: 1.6;
+      background: #fafafa;
+      color: #222;
+    }
+
+    header {
+      background: #111;
+      padding: 15px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover {
+      color: #ff9800;
+    }
+
+    /* Hero split layout */
+    .project-hero {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 80px 20px;
+      background: linear-gradient(to right, #f5f7fa, #eaeaea);
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .project-hero img {
+      width: 350px;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+      flex-shrink: 0;
+    }
+    .project-text {
+      max-width: 600px;
+    }
+    .project-text h1 {
+      font-size: 2.5em;
+      margin-bottom: 15px;
+      color: #333;
+    }
+    .project-text p {
+      font-size: 1.1em;
+      margin-bottom: 15px;
+    }
+
+    /* Content sections */
+    .section-card {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 25px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    .section-card h2 {
+      margin-bottom: 15px;
+      color: #ff9800;
+    }
+    .section-card ul {
+      padding-left: 20px;
+    }
+    .social {
+      margin-top: 25px;
+      text-align: center;
+      animation: fadeInUp 1.6s ease forwards;
+    }
+    .social a {
+      margin: 0 12px;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1em;
+      transition: color 0.3s, transform 0.3s;
+    }
+    .social a:hover {
+      color: #dfdad4;
+      transform: scale(1.1);
+    }
+    /* Additional project images */
+    .extra-images {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    .extra-images img {
+      width: 280px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Call to action */
+    .cta {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 1.2em;
+    }
+    .cta a {
+      background: #ff9800;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .cta a:hover {
+      background: #e68900;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: #fff;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+      .project-hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .project-hero img {
+        width: 90%;
+      }
+      .project-text h1 {
+        font-size: 2em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="flagship.html">Flagship Project</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero split section -->
+    <section class="project-hero">
+      <img src="images/image1.png" alt="Diamond Price Prediction Preview">
+      <div class="project-text">
+        <h1>Flagship Project: Diamond Price Prediction</h1>
+        <p><strong>Summary:</strong> A machine learning model that predicts the price of diamonds based on multiple features.</p>
+      </div>
+    </section>
+    
+    <div class="extra-images">
+      <img src="images/image.2.png" alt="Model Performance">
+      <img src="images/image3.png" alt="Data Visualization">
+    </div>
+
+    <section class="section-card">
+      <h2>Technologies Used</h2>
+      <ul>
+        <li>Jupyter Notebook</li>
+        <li>Python</li>
+      </ul>
+    </section>
+    <section class="social">
+       <p class="cta"> <a href="https://github.com/Mutatiina10/Diamondpricepredictions" target="_blank" class="btn">View Project on GitHub</a></p>
+    </section>
+
+    <section class="section-card">
+      <h2>Clarity</h2>
+      <p>The Diamond Price Prediction project uses a dataset <code>diamond.csv</code> to train and test machine learning models, predicting prices based on cut, color, clarity, and carat weight.</p>
+    </section>
+
+    <section class="section-card">
+      <h2>Context</h2>
+      <p></p>
+    </section>
+
+    <section class="section-card">
+      <h2>Challenges</h2>
+      <p>A major challenge was building a model that could also <strong>recommend optimal diamond cuts and colors</strong> based on user specifications.</p>
+    </section>
+
+    <section class="section-card">
+      <h2>Outcomes</h2>
+      <p>The resulting model successfully predicts diamond prices and provides insights into the most cost-effective features, helping users choose the best value.</p>
+    </section>
+
+    <p class="cta"><a href="contact.html">Contact me</a> </p>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mutatiina Ndyagumanawe Edigar. All rights reserved.</p>
+  </footer>
+</body>
+</html>
